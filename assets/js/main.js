@@ -50,10 +50,6 @@ heroFallbacks.forEach(([selector,url])=>{
  if(!section)return;
  const probe=new Image();
  probe.onload=()=>{};
- probe.onerror=()=>section.classList.add('image-fallback-bg');
+ probe.onerror=()=>{section.style.backgroundImage='linear-gradient(90deg,#070d12eF 0%,#070d12a8 55%,#070d1240 100%),linear-gradient(0deg,#080e13 0%,transparent 38%),url("'+url+'")';};
  probe.src=section===document.querySelector('.hero')?'https://hrelisting.com/wp-content/uploads/2022/04/Uranus-Luxury-House.jpeg':'https://hrelisting.com/wp-content/uploads/2022/04/Uranus-Luxury-House3.jpg';
- // A second image provides the visual fallback when the original property host is unavailable.
- const backup=new Image();
- backup.onerror=()=>section.classList.add('image-fallback-bg');
- backup.src=url;
 });
