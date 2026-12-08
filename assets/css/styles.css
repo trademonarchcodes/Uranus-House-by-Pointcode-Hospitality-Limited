@@ -4,3 +4,169 @@
 @media(max-width:900px){.nav-links{gap:16px}.nav-links a{font-size:.72rem}.room-grid{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:repeat(2,1fr)}.intro-grid,.content-grid,.contact-grid{gap:35px}.footer-grid{gap:30px}}
 @media(max-width:700px){.container{width:min(100% - 36px,560px)}.section{padding:76px 0}.section-head{display:block}.section-head>.btn{margin-top:22px}.nav-wrap{height:74px}.menu-toggle{display:grid;place-items:center}.nav-links{position:absolute;top:73px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;padding:12px 22px 24px;background:#0a1118f7;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-links a{padding:15px 4px;font-size:.9rem;border-bottom:1px solid var(--line)}.nav-links a:after{display:none}.nav-links .nav-book{margin-top:14px;text-align:center;border:1px solid var(--gold);border-radius:999px}.hero{min-height:760px;background-position:58% center}.hero h1{font-size:clamp(3rem,15vw,5.3rem)}.hero-note{gap:15px;flex-wrap:wrap;margin-top:42px}.intro-grid,.content-grid,.split-photo,.contact-grid{grid-template-columns:1fr}.intro-photo img{height:390px}.photo-tag{right:0}.room-grid{grid-template-columns:1fr}.room-card img{height:260px}.feature-grid{grid-template-columns:1fr 1fr}.feature{padding:22px 17px;min-height:170px}.split-photo img{height:350px}.split-photo .small-photo{height:220px}.cta-panel{padding:35px 25px;display:block}.cta-panel .btn{margin-top:24px}.page-hero{padding:150px 0 75px}.gallery-grid{columns:2;column-gap:10px}.gallery-grid figure{margin-bottom:10px}.facility-list{grid-template-columns:1fr}.form-card{padding:24px 18px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-grid{grid-template-columns:1fr;gap:25px}.footer-bottom{display:grid}.map-frame{height:300px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+/* DEVLYON ART-DIRECTION PASS — editorial hospitality */
+:root{--gold:#d3b27a;--deep:#080e13;--panel:#121d26;--cream:#f4f0e8;--muted:#a8b0b6;--line:rgba(225,207,174,.16)}
+body{background:#080e13;color:#f5f1e9;letter-spacing:-.012em}
+::selection{background:#d3b27a;color:#101820}
+.container{width:min(1240px,calc(100% - 64px))}
+h1,h2,h3{letter-spacing:-.065em}
+h2{font-size:clamp(2.8rem,5.5vw,5.4rem);line-height:.98}
+.eyebrow{font-size:.66rem;letter-spacing:.24em}
+.site-header{padding:0 0;background:linear-gradient(180deg,#070d12c9,transparent)}
+.site-header.scrolled{background:#080e13ed;box-shadow:0 10px 40px #0005}
+.nav-wrap{height:94px}
+.brand{letter-spacing:.09em;font-size:.91rem}
+.brand-mark{width:46px;height:46px;border-radius:2px;transform:rotate(45deg);font-family:var(--display);font-size:.76rem}
+.brand-mark::first-letter{transform:rotate(-45deg)}
+.brand>span:last-child{line-height:1.4}
+.nav-links{gap:clamp(14px,2vw,29px)}
+.nav-links a{font-size:.72rem;letter-spacing:.035em}
+.nav-links .nav-book{padding:13px 19px;border:1px solid #d3b27a;color:#f4e7ce;border-radius:2px;transition:.25s}
+.nav-links .nav-book:hover{background:var(--gold);color:#111820}
+.nav-links .nav-book:after{display:none}
+.hero{min-height:900px;min-height:100svh;isolation:isolate;overflow:hidden;background-image:linear-gradient(90deg,#070d12f2 0%,#070d12d9 32%,#070d1266 65%,#070d1230 100%),linear-gradient(0deg,#080e13 0%,transparent 34%),url('https://hrelisting.com/wp-content/uploads/2022/04/Uranus-Luxury-House.jpeg');background-position:center;background-size:cover}
+.hero:before{content:"";position:absolute;inset:22px;border:1px solid #d3b27a55;z-index:0;pointer-events:none}
+.hero:after{background:linear-gradient(0deg,#080e13 0%,transparent 25%);z-index:0}
+.hero-content{width:min(1240px,calc(100% - 100px));padding-top:130px;padding-bottom:90px;display:grid;grid-template-columns:minmax(0,1fr) 270px;align-items:end;gap:70px}
+.hero-content>.eyebrow{grid-column:1/-1;margin-bottom:-48px}
+.hero h1{font-size:clamp(4.8rem,10.3vw,10rem);line-height:.83;max-width:850px;margin:0 0 32px;font-weight:600;letter-spacing:-.09em}
+.hero h1 span{display:inline-block;color:#e0c28d;font-family:Georgia,serif;font-weight:400;letter-spacing:-.075em}
+.hero-copy{font-size:1rem;line-height:1.9;max-width:490px;color:#e1e2df}
+.hero-actions{gap:12px}
+.btn{border-radius:2px;padding:17px 24px;letter-spacing:.045em;text-transform:uppercase;font-size:.69rem;min-height:54px}
+.btn-outline{border-color:#e8dfce99;background:#10182066;backdrop-filter:blur(8px)}
+.hero-note{font-size:.63rem;letter-spacing:.16em;margin-top:46px}
+.hero-note i{width:5px;height:5px}
+.hero-aside{align-self:end;border:1px solid #e0c28d77;background:#101820a6;backdrop-filter:blur(14px);padding:28px 25px;margin-bottom:8px;position:relative}
+.hero-aside:before{content:"";position:absolute;width:42px;height:2px;background:var(--gold);top:-1px;left:25px}
+.hero-aside .aside-number{font:400 3.8rem/1 Georgia,serif;color:var(--gold);display:block;margin:12px 0}
+.hero-aside p{font-size:.78rem;line-height:1.8;color:#d3d6d5;margin:0}
+.hero-aside a{display:inline-block;color:var(--gold);font-size:.68rem;text-transform:uppercase;letter-spacing:.14em;font-weight:800;margin-top:22px}
+.section{padding:135px 0}
+.intro-grid{gap:110px}
+.intro-photo{padding:0 30px 30px 0}
+.intro-photo:before{content:"";position:absolute;z-index:-1;inset:32px 0 0 32px;border:1px solid #d3b27a88}
+.intro-photo img{height:610px;border-radius:0;filter:saturate(.82)}
+.photo-tag{bottom:0;right:0;background:var(--gold);padding:19px 23px;letter-spacing:.17em;font-size:.67rem}
+.intro-grid h2{max-width:560px}
+.intro-grid .lead{font-size:1.12rem;line-height:1.9}
+.room-grid{gap:18px}
+.room-card{background:#111b23;border:0;border-bottom:1px solid #d3b27a55;position:relative}
+.room-card:nth-child(2){transform:translateY(34px)}
+.room-card:nth-child(2):hover{transform:translateY(25px)}
+.room-card:nth-child(1) img{height:370px}
+.room-card:nth-child(2) img{height:370px}
+.room-card:nth-child(3) img{height:370px}
+.room-image{position:relative}
+.room-image:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#080e1370);pointer-events:none}
+.room-info{padding:27px 25px 30px}
+.room-info h3{font-size:1.8rem}
+.room-info p{line-height:1.8}
+.room-meta{font-size:.65rem;letter-spacing:.11em}
+.feature-grid{gap:0;background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature{background:transparent;padding:34px 28px;min-height:205px;border-right:1px solid var(--line)}
+.feature:first-child{padding-left:0}
+.feature-icon{font-size:1.7rem;color:var(--gold);margin-bottom:29px}
+.feature h3{font-size:1.12rem;letter-spacing:-.035em}
+.feature p{line-height:1.8}
+.split-photo{gap:20px}
+.split-photo img{filter:saturate(.82)}
+.split-photo>img{height:650px}
+.split-photo .small-photo{height:315px}
+.quote-band{padding:105px 0;background:#d3b27a}
+.quote-band h2{font-size:clamp(3rem,6vw,6.1rem);letter-spacing:-.075em;line-height:.98;max-width:950px}
+.quote-band .btn{background:#101820;color:#f4f0e8;border-color:#101820}
+.quote-band .btn:hover{background:#25333d;color:#fff}
+.cta-panel{padding:78px;background:linear-gradient(120deg,#172630,#0d151c);border:1px solid #d3b27a55;position:relative;overflow:hidden}
+.cta-panel:after{content:"UH";position:absolute;right:35px;bottom:-110px;font:400 18rem Georgia,serif;color:#ffffff08;pointer-events:none}
+.cta-panel>*{position:relative;z-index:1}
+.page-hero{min-height:510px;padding:205px 0 110px;position:relative;background-image:linear-gradient(90deg,#080e13ed,#080e1388),linear-gradient(0deg,#080e13,transparent 35%),url('https://hrelisting.com/wp-content/uploads/2022/04/Uranus-Luxury-House3.jpg');background-position:center 45%;border-bottom:1px solid var(--line)}
+.page-hero:after{content:"";position:absolute;right:5%;bottom:0;width:1px;height:95px;background:var(--gold)}
+.page-hero h1{font-size:clamp(4rem,8vw,8rem);line-height:.88;letter-spacing:-.09em;max-width:900px}
+.page-hero p{font-size:1rem;line-height:1.9;color:#d0d4d4;max-width:570px}
+.content-grid{gap:90px}
+.content-grid img{height:570px;filter:saturate(.82)}
+.facility-list{gap:0;border-top:1px solid var(--line)}
+.facility-item{background:transparent;border:0;border-bottom:1px solid var(--line);padding:25px 18px}
+.facility-item:before{content:"✳";color:var(--gold);margin-right:13px;font-size:.75rem}
+.facility-item strong{display:inline;font-family:var(--display);font-weight:600}
+.facility-item span{display:block;margin:9px 0 0 29px;line-height:1.7}
+.gallery-grid{columns:3;column-gap:14px}
+.gallery-grid figure{margin-bottom:14px;background:#111b23}
+.gallery-grid img{filter:saturate(.8);transition:transform .8s,filter .8s}
+.gallery-grid figure:hover img{filter:saturate(1.08);transform:scale(1.045)}
+.gallery-grid figcaption{padding:48px 20px 18px;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase}
+.form-card{background:#111b23;border:1px solid #d3b27a55;padding:42px}
+.field input,.field select,.field textarea{border-radius:0;background:#0a1118;border-color:#ffffff20;padding:16px}
+.field label{letter-spacing:.07em;text-transform:uppercase;font-size:.65rem}
+.contact-detail{padding:24px 0;border-color:var(--line)}
+.contact-detail small{font-size:.62rem;letter-spacing:.2em}
+.contact-detail strong{line-height:1.8}
+.map-frame{filter:grayscale(1) brightness(.78) contrast(1.1);margin-top:20px}
+.site-footer{padding:95px 0 28px;background:#060b0f;border-top:1px solid #d3b27a44}
+.footer-grid{grid-template-columns:1.5fr .8fr 1fr;gap:80px;padding-bottom:70px}
+.footer-grid .eyebrow{margin-bottom:8px}
+.footer-grid p,.footer-grid a{line-height:1.9}
+.footer-links a:hover{color:var(--gold)}
+.footer-bottom{font-size:.68rem;letter-spacing:.04em}
+.dev-credit strong{letter-spacing:.15em}
+.reveal{transform:translateY(35px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1)}
+.notice{background:#d3b27a12;border-color:var(--gold);line-height:1.8}
+@media(max-width:900px){.hero-content{grid-template-columns:1fr 230px;gap:30px}.hero h1{font-size:clamp(4rem,10vw,7rem)}.intro-grid{gap:55px}.room-card:nth-child(2){transform:none}.room-card:nth-child(2):hover{transform:translateY(-7px)}.room-card img{height:300px}.footer-grid{gap:35px}}
+@media(max-width:700px){
+.container{width:calc(100% - 38px)}
+.nav-wrap{height:76px}
+.brand{font-size:.78rem}
+.brand-mark{width:39px;height:39px}
+.menu-toggle{border-radius:2px}
+.nav-links{top:75px;background:#080e13f7;padding:14px 20px 22px}
+.nav-links .nav-book{border-radius:2px}
+.hero{min-height:880px;min-height:100svh;background-position:58% center}
+.hero:before{inset:10px}
+.hero-content{width:calc(100% - 58px);display:block;padding-top:145px;padding-bottom:75px}
+.hero-content>.eyebrow{margin:0 0 34px}
+.hero h1{font-size:clamp(4rem,17vw,6.5rem);line-height:.86;margin:0 0 26px}
+.hero-copy{font-size:.91rem;line-height:1.85;max-width:440px}
+.hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.hero-actions .btn{padding:14px 10px;font-size:.61rem;min-height:54px}
+.hero-note{margin-top:30px;font-size:.58rem;gap:13px}
+.hero-aside{display:none}
+.section{padding:88px 0}
+.intro-grid{gap:62px}
+.intro-photo{padding:0 18px 18px 0}
+.intro-photo img{height:430px}
+.intro-photo:before{inset:20px 0 0 20px}
+.photo-tag{padding:14px 16px;font-size:.58rem}
+h2{font-size:clamp(2.8rem,12vw,4rem)}
+.intro-grid .lead{font-size:1rem}
+.room-grid{gap:22px}
+.room-card:nth-child(2){transform:none}
+.room-card img,.room-card:nth-child(1) img,.room-card:nth-child(2) img,.room-card:nth-child(3) img{height:290px}
+.room-info{padding:22px 20px 25px}
+.room-info h3{font-size:1.65rem}
+.feature-grid{grid-template-columns:1fr 1fr}
+.feature{padding:24px 15px;min-height:190px}
+.feature:first-child{padding-left:15px}
+.feature-icon{margin-bottom:20px}
+.feature h3{font-size:.95rem}
+.feature p{font-size:.75rem}
+.split-photo{gap:12px}
+.split-photo>img{height:390px}
+.split-photo .small-photo{height:220px}
+.quote-band{padding:78px 0}
+.quote-band h2{font-size:clamp(3rem,12vw,4.5rem)}
+.cta-panel{padding:40px 25px}
+.page-hero{min-height:430px;padding:160px 0 85px}
+.page-hero h1{font-size:clamp(3.8rem,16vw,6rem)}
+.content-grid{gap:38px}
+.content-grid img{height:390px}
+.gallery-grid{columns:2;column-gap:9px}
+.gallery-grid figure{margin-bottom:9px}
+.gallery-grid figcaption{font-size:.55rem;padding:35px 11px 12px}
+.form-card{padding:27px 18px}
+.footer-grid{grid-template-columns:1fr;gap:35px;padding-bottom:45px}
+.site-footer{padding:70px 0 25px}
+.footer-bottom{gap:10px}
+}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
