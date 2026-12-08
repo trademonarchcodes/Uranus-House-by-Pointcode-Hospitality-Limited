@@ -1,4 +1,4 @@
-const BOOKING_URL='https://neo.cultbooking.com/';
+const BOOKING_URL='https://neo.cultbooking.com/CPC/?agentcode=58078&hotelcode=128616';
 const WHATSAPP='2348145112341';
 const navItems=[['Home','index.html'],['Rooms & Suites','rooms.html'],['Facilities','facilities.html'],['Gallery','gallery.html'],['About','about.html'],['Contact','contact.html']];
 const current=location.pathname.split('/').pop()||'index.html';
