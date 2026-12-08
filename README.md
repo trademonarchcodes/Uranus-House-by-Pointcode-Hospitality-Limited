@@ -19,7 +19,7 @@ Premium multi-page hotel website redesign by DEVLYON.
 No build step or package installation is required. Open `index.html` locally or publish the repository root with GitHub Pages.
 
 ## Booking and enquiries
-- Existing booking platform: https://neo.cultbooking.com/
+- Existing booking platform: https://neo.cultbooking.com/CPC/?agentcode=58078&hotelcode=128616
 - WhatsApp reservation enquiries: +234 814 511 2341
 
 Reservation form submissions open WhatsApp with the guest's details. The form does not confirm a booking.
